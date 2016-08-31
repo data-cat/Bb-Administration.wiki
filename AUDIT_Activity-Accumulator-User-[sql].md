@@ -9,4 +9,4 @@ Modify WHERE clauses:
 * **AND USERS.USER_ID='_sample.userid_'** to filter for user based on Blackboard username.
 
 
-[library.blackboard.com](http://library.blackboard.com/ref/fea8bb86-1720-4b14-bb81-542d973b5338/tables/as_core/activity_accumulator.html) documentation
+[library.blackboard.com](http://library.blackboard.com/ref/fea8bb86-1720-4b14-bb81-542d973b5338/tables/as_core/activity_accumulator.html) documentation: ACTIVITY_ACCUMULATOR table
